@@ -1,0 +1,258 @@
+{
+ "org": "carma-dev-playground-deployments",
+ "source": "cismet/carma",
+ "has_live": false,
+ "deployments": [
+  {
+   "repo": "alkis-renderer-playground",
+   "project": "alkis-renderer-playground",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/alkis-renderer-playground/",
+   "deployed": {
+    "at": "2025-02-05T11:53:01Z",
+    "commit": "288879e80f510d0bf9bcb6fa14826083f850231e",
+    "title": "Dx/update nx (#246)"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "annotations",
+   "project": "annotations",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/annotations/",
+   "deployed": {
+    "at": "2026-11-26T19:55:30Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "cesium-reference",
+   "project": "cesium-reference",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/cesium-reference/",
+   "deployed": {
+    "at": "2026-11-25T19:52:42Z",
+    "commit": "31c3e9a39c216ae4d7b8a7a0339e675051ee1599",
+    "title": "Merge pull request #718 from cismet/feature/0711-add-panorama-viewer"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "corona-praeventation",
+   "project": "corona-praeventation",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/corona-praeventation/",
+   "deployed": {
+    "at": "2026-11-26T19:53:00Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "docviewer-playground",
+   "project": "docviewer-playground",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/docviewer-playground/",
+   "deployed": {
+    "at": "2026-11-25T19:51:27Z",
+    "commit": "31c3e9a39c216ae4d7b8a7a0339e675051ee1599",
+    "title": "Merge pull request #718 from cismet/feature/0711-add-panorama-viewer"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "feature-info-playground",
+   "project": "feature-info-playground",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/feature-info-playground/",
+   "deployed": {
+    "at": "2026-11-26T19:54:06Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "fuzzy-search-playground",
+   "project": "fuzzy-search-playground",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/fuzzy-search-playground/",
+   "deployed": {
+    "at": "2026-06-25T17:51:05Z",
+    "commit": "e2432cc663b59b5deefc6601411c74ff7202cf6e",
+    "title": "update react-cismap"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "generic-topicmap",
+   "project": "generic-topicmaps-playground",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/generic-topicmap/",
+   "deployed": {
+    "at": "2026-12-01T11:12:49Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "geoportal-playground",
+   "project": "geoportal-playground",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/geoportal-playground/",
+   "deployed": {
+    "at": "2026-12-01T11:16:36Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "map-control-playground",
+   "project": "map-control-playground",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/map-control-playground/",
+   "deployed": {
+    "at": "2026-11-26T19:48:14Z",
+    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
+    "title": "dynamic styling toggles can be greyed out while another option is selected"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "measurements-playground",
+   "project": "measurements-playground",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
+   "deployed": {
+    "at": "2026-11-30T15:21:50Z",
+    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "ng-topicmap-playground",
+   "project": "ng-topicmap-playground",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/",
+   "deployed": {
+    "at": "2026-11-30T15:18:25Z",
+    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
+    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "parkscheinautomaten",
+   "project": "parkscheinautomaten",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/parkscheinautomaten/",
+   "deployed": {
+    "at": "2026-11-25T19:49:49Z",
+    "commit": "31c3e9a39c216ae4d7b8a7a0339e675051ee1599",
+    "title": "Merge pull request #718 from cismet/feature/0711-add-panorama-viewer"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "pointclouds",
+   "project": "pointcloud-stories",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/pointclouds/",
+   "deployed": {
+    "at": "2026-12-01T11:14:43Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "stories",
+   "project": "stories",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/stories/",
+   "deployed": {
+    "at": "2026-12-01T11:20:05Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": null
+  },
+  {
+   "repo": "techdemo",
+   "project": "techdemo",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/techdemo/",
+   "deployed": {
+    "at": "2026-11-25T19:53:33Z",
+    "commit": "31c3e9a39c216ae4d7b8a7a0339e675051ee1599",
+    "title": "Merge pull request #718 from cismet/feature/0711-add-panorama-viewer"
+   },
+   "live": {
+    "kind": "same"
+   }
+  },
+  {
+   "repo": "vector",
+   "project": "vector",
+   "target": "dev",
+   "url": "https://carma-dev-playground-deployments.github.io/vector/",
+   "deployed": {
+    "at": "2026-12-01T11:14:36Z",
+    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
+    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+   },
+   "live": {
+    "kind": "same"
+   }
+  }
+ ],
+ "missing": [],
+ "others": [
+  {
+   "repo": "carmamap-playground",
+   "url": "https://carma-dev-playground-deployments.github.io/carmamap-playground/"
+  },
+  {
+   "repo": "cesium-playground",
+   "url": "https://carma-dev-playground-deployments.github.io/cesium-playground/"
+  },
+  {
+   "repo": "deployment_template",
+   "url": "https://carma-dev-playground-deployments.github.io/deployment_template/"
+  }
+ ]
+}

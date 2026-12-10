@@ -205,9 +205,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/stories/",
    "deployed": {
-    "at": "2026-12-01T11:20:05Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-10T11:05:38Z",
+    "commit": "db703ea27785c9a7c865ee32aa49fe9455ca7134",
+    "title": "fix(geoportal): PALM-4U cards state the simulated area as 1.2 x 1.2 km, not one square kilometre"
    },
    "live": null
   },

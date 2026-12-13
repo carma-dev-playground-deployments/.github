@@ -205,9 +205,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/stories/",
    "deployed": {
-    "at": "2026-12-10T11:05:38Z",
-    "commit": "db703ea27785c9a7c865ee32aa49fe9455ca7134",
-    "title": "fix(geoportal): PALM-4U cards state the simulated area as 1.2 x 1.2 km, not one square kilometre"
+    "at": "2026-12-13T12:27:49Z",
+    "commit": "471a01e65bab2e4aff51e4c05cc61ba607a461cf",
+    "title": "fix(geoportal): glide onto the print area before collecting print layers"
    },
    "live": null
   },

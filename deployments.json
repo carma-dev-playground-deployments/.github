@@ -51,9 +51,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/corona-praeventation/",
    "deployed": {
-    "at": "2026-11-26T19:53:00Z",
-    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
-    "title": "dynamic styling toggles can be greyed out while another option is selected"
+    "at": "2026-12-14T08:05:53Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "same"
@@ -79,9 +79,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/feature-info-playground/",
    "deployed": {
-    "at": "2026-11-26T19:54:06Z",
-    "commit": "72343ba6f84c986280499db2cb5d9fca3a0549c2",
-    "title": "dynamic styling toggles can be greyed out while another option is selected"
+    "at": "2026-12-14T08:03:47Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "same"
@@ -149,9 +149,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-11-30T15:21:50Z",
-    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
-    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+    "at": "2026-12-14T08:06:14Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "same"
@@ -163,9 +163,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/",
    "deployed": {
-    "at": "2026-11-30T15:18:25Z",
-    "commit": "4df3c7303398c8a86aa78980d843329be0eeda9c",
-    "title": "Merge pull request #873 from cismet/feature/0872-vorhabenkarte-vector-rvr-map"
+    "at": "2026-12-14T08:03:43Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "same"
@@ -177,9 +177,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/parkscheinautomaten/",
    "deployed": {
-    "at": "2026-11-25T19:49:49Z",
-    "commit": "31c3e9a39c216ae4d7b8a7a0339e675051ee1599",
-    "title": "Merge pull request #718 from cismet/feature/0711-add-panorama-viewer"
+    "at": "2026-12-14T08:14:12Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "same"
@@ -191,9 +191,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/pointclouds/",
    "deployed": {
-    "at": "2026-12-01T11:14:43Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-14T08:06:14Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "same"
@@ -205,9 +205,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/stories/",
    "deployed": {
-    "at": "2026-12-13T12:27:49Z",
-    "commit": "471a01e65bab2e4aff51e4c05cc61ba607a461cf",
-    "title": "fix(geoportal): glide onto the print area before collecting print layers"
+    "at": "2026-12-14T08:09:16Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": null
   },
@@ -231,9 +231,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/vector/",
    "deployed": {
-    "at": "2026-12-01T11:14:36Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-14T08:07:50Z",
+    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
+    "title": "#886 match edit icon size to other info box icons"
    },
    "live": {
     "kind": "same"

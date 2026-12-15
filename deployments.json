@@ -51,9 +51,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/corona-praeventation/",
    "deployed": {
-    "at": "2026-12-14T08:05:53Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T11:45:17Z",
+    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
+    "title": "#890 improve mobile building datasheet"
    },
    "live": {
     "kind": "same"
@@ -79,9 +79,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/feature-info-playground/",
    "deployed": {
-    "at": "2026-12-14T08:03:47Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T11:45:02Z",
+    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
+    "title": "#890 improve mobile building datasheet"
    },
    "live": {
     "kind": "same"
@@ -107,9 +107,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/generic-topicmap/",
    "deployed": {
-    "at": "2026-12-01T11:12:49Z",
-    "commit": "386b8276ab87ba87652d32b8fdabf9dfdefd28b4",
-    "title": "fix(utils): detect PR previews by the carma-pr-deployments host"
+    "at": "2026-12-15T11:48:54Z",
+    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
+    "title": "#890 improve mobile building datasheet"
    },
    "live": {
     "kind": "same"
@@ -149,9 +149,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-14T08:06:14Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T11:46:47Z",
+    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
+    "title": "#890 improve mobile building datasheet"
    },
    "live": {
     "kind": "same"
@@ -163,9 +163,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/",
    "deployed": {
-    "at": "2026-12-15T07:09:51Z",
-    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
-    "title": "Bind Vite dev servers to localhost by default"
+    "at": "2026-12-15T11:46:42Z",
+    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
+    "title": "#890 improve mobile building datasheet"
    },
    "live": {
     "kind": "same"
@@ -177,9 +177,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/parkscheinautomaten/",
    "deployed": {
-    "at": "2026-12-14T08:14:12Z",
-    "commit": "3a5893800b9209f628d67e6dc49a7fe9a5b34ee3",
-    "title": "#886 match edit icon size to other info box icons"
+    "at": "2026-12-15T11:48:56Z",
+    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
+    "title": "#890 improve mobile building datasheet"
    },
    "live": {
     "kind": "same"
@@ -191,9 +191,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/pointclouds/",
    "deployed": {
-    "at": "2026-12-15T07:06:03Z",
-    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
-    "title": "Bind Vite dev servers to localhost by default"
+    "at": "2026-12-15T11:47:45Z",
+    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
+    "title": "#890 improve mobile building datasheet"
    },
    "live": {
     "kind": "same"
@@ -205,9 +205,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/stories/",
    "deployed": {
-    "at": "2026-12-15T07:12:52Z",
-    "commit": "68647aa18792b4f1084bedf46d464fe7d22d6029",
-    "title": "Bind Vite dev servers to localhost by default"
+    "at": "2026-12-15T11:57:50Z",
+    "commit": "dcf7f31562f2fd24f084ec84230ef3a5f01cc502",
+    "title": "#890 improve mobile building datasheet"
    },
    "live": null
   },

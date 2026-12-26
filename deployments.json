@@ -121,9 +121,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-26T17:44:03Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
+    "at": "2026-12-26T19:55:27Z",
+    "commit": "ceb5972cc353047fc37d5278170f6096cc7a8319",
+    "title": "fix(maplibre): no click areas for symbols behind the camera"
    },
    "live": {
     "kind": "same"
@@ -135,9 +135,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/",
    "deployed": {
-    "at": "2026-12-26T17:44:56Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
+    "at": "2026-12-26T19:55:26Z",
+    "commit": "ceb5972cc353047fc37d5278170f6096cc7a8319",
+    "title": "fix(maplibre): no click areas for symbols behind the camera"
    },
    "live": {
     "kind": "same"

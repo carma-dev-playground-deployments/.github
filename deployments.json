@@ -9,37 +9,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/alkis-renderer-playground/",
    "deployed": {
-    "at": "2026-12-17T16:47:44Z",
-    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
-    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "annotations",
-   "project": "annotations",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/annotations/",
-   "deployed": {
-    "at": "2026-12-17T16:50:41Z",
-    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
-    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "cesium-reference",
-   "project": "cesium-reference",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/cesium-reference/",
-   "deployed": {
-    "at": "2026-12-17T16:51:05Z",
-    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
-    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
+    "at": "2026-12-26T17:41:14Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -51,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/corona-praeventation/",
    "deployed": {
-    "at": "2026-12-18T14:34:44Z",
-    "commit": "37568e87c40f40ad9b4aaf72ed14bcde62861ff4",
-    "title": "test(e2e): give Chrome software WebGL in CI via a shared chromeProject"
+    "at": "2026-12-26T17:43:53Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -65,9 +37,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/docviewer-playground/",
    "deployed": {
-    "at": "2026-12-17T16:49:04Z",
-    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
-    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
+    "at": "2026-12-26T17:45:16Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -79,9 +51,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/feature-info-playground/",
    "deployed": {
-    "at": "2026-12-18T14:30:09Z",
-    "commit": "37568e87c40f40ad9b4aaf72ed14bcde62861ff4",
-    "title": "test(e2e): give Chrome software WebGL in CI via a shared chromeProject"
+    "at": "2026-12-26T17:43:51Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -93,9 +65,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/fuzzy-search-playground/",
    "deployed": {
-    "at": "2026-12-17T16:50:13Z",
-    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
-    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
+    "at": "2026-12-26T17:45:22Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -107,9 +79,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/generic-topicmap/",
    "deployed": {
-    "at": "2026-12-18T14:34:51Z",
-    "commit": "37568e87c40f40ad9b4aaf72ed14bcde62861ff4",
-    "title": "test(e2e): give Chrome software WebGL in CI via a shared chromeProject"
+    "at": "2026-12-26T17:43:55Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -121,9 +93,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/geoportal-playground/",
    "deployed": {
-    "at": "2026-12-18T14:33:58Z",
-    "commit": "37568e87c40f40ad9b4aaf72ed14bcde62861ff4",
-    "title": "test(e2e): give Chrome software WebGL in CI via a shared chromeProject"
+    "at": "2026-12-26T17:42:29Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -135,9 +107,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/map-control-playground/",
    "deployed": {
-    "at": "2026-12-17T16:47:20Z",
-    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
-    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
+    "at": "2026-12-26T17:44:40Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -149,9 +121,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-20T16:47:24Z",
-    "commit": "548855978a9cc2adcefe888eb685d4c00401ed83",
-    "title": "Revert \"feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays\""
+    "at": "2026-12-26T17:44:03Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -163,9 +135,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/",
    "deployed": {
-    "at": "2026-12-20T16:47:20Z",
-    "commit": "548855978a9cc2adcefe888eb685d4c00401ed83",
-    "title": "Revert \"feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays\""
+    "at": "2026-12-26T17:44:56Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -177,39 +149,13 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/parkscheinautomaten/",
    "deployed": {
-    "at": "2026-12-18T14:32:54Z",
-    "commit": "37568e87c40f40ad9b4aaf72ed14bcde62861ff4",
-    "title": "test(e2e): give Chrome software WebGL in CI via a shared chromeProject"
+    "at": "2026-12-26T17:45:47Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
    }
-  },
-  {
-   "repo": "pointclouds",
-   "project": "pointcloud-stories",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/pointclouds/",
-   "deployed": {
-    "at": "2026-12-20T16:47:18Z",
-    "commit": "548855978a9cc2adcefe888eb685d4c00401ed83",
-    "title": "Revert \"feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays\""
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "stories",
-   "project": "stories",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/stories/",
-   "deployed": {
-    "at": "2026-12-20T16:47:12Z",
-    "commit": "548855978a9cc2adcefe888eb685d4c00401ed83",
-    "title": "Revert \"feat(maplibre): per-tileset depth tolerance for 3D Tiles overlays\""
-   },
-   "live": null
   },
   {
    "repo": "techdemo",
@@ -217,9 +163,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/techdemo/",
    "deployed": {
-    "at": "2026-12-17T16:48:58Z",
-    "commit": "5e827ae8a5c817e852320ef1347b99c0cda039b9",
-    "title": "docs: lift the Vite 5 / Vitest 1.6 pin"
+    "at": "2026-12-26T17:45:09Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -231,9 +177,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/vector/",
    "deployed": {
-    "at": "2026-12-18T14:31:21Z",
-    "commit": "37568e87c40f40ad9b4aaf72ed14bcde62861ff4",
-    "title": "test(e2e): give Chrome software WebGL in CI via a shared chromeProject"
+    "at": "2026-12-26T17:43:07Z",
+    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
+    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
    },
    "live": {
     "kind": "same"
@@ -243,6 +189,10 @@
  "missing": [],
  "others": [
   {
+   "repo": "annotations",
+   "url": "https://carma-dev-playground-deployments.github.io/annotations/"
+  },
+  {
    "repo": "carmamap-playground",
    "url": "https://carma-dev-playground-deployments.github.io/carmamap-playground/"
   },
@@ -251,8 +201,20 @@
    "url": "https://carma-dev-playground-deployments.github.io/cesium-playground/"
   },
   {
+   "repo": "cesium-reference",
+   "url": "https://carma-dev-playground-deployments.github.io/cesium-reference/"
+  },
+  {
    "repo": "deployment_template",
    "url": "https://carma-dev-playground-deployments.github.io/deployment_template/"
+  },
+  {
+   "repo": "pointclouds",
+   "url": "https://carma-dev-playground-deployments.github.io/pointclouds/"
+  },
+  {
+   "repo": "stories",
+   "url": "https://carma-dev-playground-deployments.github.io/stories/"
   }
  ]
 }

@@ -23,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/corona-praeventation/",
    "deployed": {
-    "at": "2026-12-27T15:15:35Z",
-    "commit": "0e893fb57f85313e97be1f08e17fff4db69f6053",
-    "title": "Merge pull request #903 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot"
+    "at": "2026-12-28T07:07:08Z",
+    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
+    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
    },
    "live": {
     "kind": "same"
@@ -51,9 +51,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/feature-info-playground/",
    "deployed": {
-    "at": "2026-12-27T15:13:57Z",
-    "commit": "0e893fb57f85313e97be1f08e17fff4db69f6053",
-    "title": "Merge pull request #903 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot"
+    "at": "2026-12-28T07:02:58Z",
+    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
+    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
    },
    "live": {
     "kind": "same"
@@ -79,9 +79,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/generic-topicmap/",
    "deployed": {
-    "at": "2026-12-27T15:15:14Z",
-    "commit": "0e893fb57f85313e97be1f08e17fff4db69f6053",
-    "title": "Merge pull request #903 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot"
+    "at": "2026-12-28T07:07:12Z",
+    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
+    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
    },
    "live": {
     "kind": "same"
@@ -93,9 +93,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/geoportal-playground/",
    "deployed": {
-    "at": "2026-12-27T15:14:08Z",
-    "commit": "0e893fb57f85313e97be1f08e17fff4db69f6053",
-    "title": "Merge pull request #903 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot"
+    "at": "2026-12-28T07:05:01Z",
+    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
+    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
    },
    "live": {
     "kind": "same"
@@ -107,9 +107,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/map-control-playground/",
    "deployed": {
-    "at": "2026-12-26T17:44:40Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
+    "at": "2026-12-28T07:07:13Z",
+    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
+    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
    },
    "live": {
     "kind": "same"
@@ -121,9 +121,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-27T15:14:37Z",
-    "commit": "0e893fb57f85313e97be1f08e17fff4db69f6053",
-    "title": "Merge pull request #903 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot"
+    "at": "2026-12-28T07:04:16Z",
+    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
+    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
    },
    "live": {
     "kind": "same"
@@ -135,9 +135,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/",
    "deployed": {
-    "at": "2026-12-27T15:16:36Z",
-    "commit": "0e893fb57f85313e97be1f08e17fff4db69f6053",
-    "title": "Merge pull request #903 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot"
+    "at": "2026-12-28T07:04:15Z",
+    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
+    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
    },
    "live": {
     "kind": "same"
@@ -149,9 +149,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/parkscheinautomaten/",
    "deployed": {
-    "at": "2026-12-27T15:18:36Z",
-    "commit": "0e893fb57f85313e97be1f08e17fff4db69f6053",
-    "title": "Merge pull request #903 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot"
+    "at": "2026-12-28T07:03:51Z",
+    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
+    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
    },
    "live": {
     "kind": "same"
@@ -163,9 +163,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/techdemo/",
    "deployed": {
-    "at": "2026-12-27T15:17:52Z",
-    "commit": "0e893fb57f85313e97be1f08e17fff4db69f6053",
-    "title": "Merge pull request #903 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot"
+    "at": "2026-12-28T07:05:58Z",
+    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
+    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
    },
    "live": {
     "kind": "same"
@@ -177,9 +177,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/vector/",
    "deployed": {
-    "at": "2026-12-27T15:17:39Z",
-    "commit": "0e893fb57f85313e97be1f08e17fff4db69f6053",
-    "title": "Merge pull request #903 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot"
+    "at": "2026-12-28T07:06:08Z",
+    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
+    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
    },
    "live": {
     "kind": "same"

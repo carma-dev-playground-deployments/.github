@@ -23,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/corona-praeventation/",
    "deployed": {
-    "at": "2026-12-28T07:07:08Z",
-    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
-    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
+    "at": "2026-12-28T10:47:25Z",
+    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
+    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
    },
    "live": {
     "kind": "same"
@@ -51,9 +51,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/feature-info-playground/",
    "deployed": {
-    "at": "2026-12-28T07:02:58Z",
-    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
-    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
+    "at": "2026-12-28T10:47:32Z",
+    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
+    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
    },
    "live": {
     "kind": "same"
@@ -79,9 +79,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/generic-topicmap/",
    "deployed": {
-    "at": "2026-12-28T07:07:12Z",
-    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
-    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
+    "at": "2026-12-28T10:48:42Z",
+    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
+    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
    },
    "live": {
     "kind": "same"
@@ -93,9 +93,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/geoportal-playground/",
    "deployed": {
-    "at": "2026-12-28T07:05:01Z",
-    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
-    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
+    "at": "2026-12-28T10:47:49Z",
+    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
+    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
    },
    "live": {
     "kind": "same"
@@ -107,9 +107,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/map-control-playground/",
    "deployed": {
-    "at": "2026-12-28T07:07:13Z",
-    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
-    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
+    "at": "2026-12-28T10:50:20Z",
+    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
+    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
    },
    "live": {
     "kind": "same"
@@ -121,9 +121,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-28T07:46:43Z",
-    "commit": "334409f52bfeeaf9d7bd39d129cef1132a256009",
-    "title": "Merge pull request #904 from cismet/feature/geoportal-instant-start"
+    "at": "2026-12-28T10:47:57Z",
+    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
+    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
    },
    "live": {
     "kind": "same"
@@ -135,9 +135,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/",
    "deployed": {
-    "at": "2026-12-28T07:48:45Z",
-    "commit": "334409f52bfeeaf9d7bd39d129cef1132a256009",
-    "title": "Merge pull request #904 from cismet/feature/geoportal-instant-start"
+    "at": "2026-12-28T10:48:05Z",
+    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
+    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
    },
    "live": {
     "kind": "same"
@@ -149,9 +149,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/parkscheinautomaten/",
    "deployed": {
-    "at": "2026-12-28T07:03:51Z",
-    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
-    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
+    "at": "2026-12-28T10:47:53Z",
+    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
+    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
    },
    "live": {
     "kind": "same"
@@ -177,9 +177,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/vector/",
    "deployed": {
-    "at": "2026-12-28T07:06:08Z",
-    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
-    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
+    "at": "2026-12-28T10:50:05Z",
+    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
+    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
    },
    "live": {
     "kind": "same"

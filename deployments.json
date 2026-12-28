@@ -23,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/corona-praeventation/",
    "deployed": {
-    "at": "2026-12-28T10:47:25Z",
-    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
-    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
+    "at": "2026-12-28T12:03:57Z",
+    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
+    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
    },
    "live": {
     "kind": "same"
@@ -51,9 +51,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/feature-info-playground/",
    "deployed": {
-    "at": "2026-12-28T10:47:32Z",
-    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
-    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
+    "at": "2026-12-28T12:02:22Z",
+    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
+    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
    },
    "live": {
     "kind": "same"
@@ -79,9 +79,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/generic-topicmap/",
    "deployed": {
-    "at": "2026-12-28T10:48:42Z",
-    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
-    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
+    "at": "2026-12-28T12:02:05Z",
+    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
+    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
    },
    "live": {
     "kind": "same"
@@ -93,9 +93,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/geoportal-playground/",
    "deployed": {
-    "at": "2026-12-28T10:47:49Z",
-    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
-    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
+    "at": "2026-12-28T12:04:16Z",
+    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
+    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
    },
    "live": {
     "kind": "same"
@@ -107,9 +107,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/map-control-playground/",
    "deployed": {
-    "at": "2026-12-28T10:50:20Z",
-    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
-    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
+    "at": "2026-12-28T12:04:21Z",
+    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
+    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
    },
    "live": {
     "kind": "same"
@@ -121,9 +121,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-28T10:47:57Z",
-    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
-    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
+    "at": "2026-12-28T12:04:47Z",
+    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
+    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
    },
    "live": {
     "kind": "same"
@@ -135,9 +135,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/",
    "deployed": {
-    "at": "2026-12-28T10:48:05Z",
-    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
-    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
+    "at": "2026-12-28T12:03:56Z",
+    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
+    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
    },
    "live": {
     "kind": "same"
@@ -149,9 +149,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/parkscheinautomaten/",
    "deployed": {
-    "at": "2026-12-28T10:47:53Z",
-    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
-    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
+    "at": "2026-12-28T12:05:30Z",
+    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
+    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
    },
    "live": {
     "kind": "same"
@@ -177,9 +177,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/vector/",
    "deployed": {
-    "at": "2026-12-28T10:50:05Z",
-    "commit": "13c644adac321800621d509a3c0cb7594072a81d",
-    "title": "Merge pull request #815 from cismet/feature/0814-additive-sharing-of-workflows"
+    "at": "2026-12-28T12:03:28Z",
+    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
+    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
    },
    "live": {
     "kind": "same"

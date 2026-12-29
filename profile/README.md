@@ -12,7 +12,7 @@ The playgrounds of [cismet/carma](https://github.com/cismet/carma) as built from
 | Playground | Deployed | carma commit |
 |---|---|---|
 | [alkis-renderer-playground](https://carma-dev-playground-deployments.github.io/alkis-renderer-playground/) | 2026-12-26 18:41 | [`08e1474`](https://github.com/cismet/carma/commit/08e14748f75eaf45b1f6ab7cda450933791b96da) Merge pull request #871 from cismet/feature/0868-cesium-to-mapl… |
-| [measurements-playground](https://carma-dev-playground-deployments.github.io/measurements-playground/) | 2026-12-29 13:24 | [`973cce2`](https://github.com/cismet/carma/commit/973cce20884d369e580673c3dad8691eab4a3d18) Merge pull request #908 from cismet/feature/carma-twin-city-fol… |
+| [measurements-playground](https://carma-dev-playground-deployments.github.io/measurements-playground/) | 2026-12-29 15:50 | [`1ed214f`](https://github.com/cismet/carma/commit/1ed214fe55a5b11846b6a25a786f862732bac0c9) feat(stadtplan): put the aerial photo on the vector Stadtplan |
 
 <details>
 <summary>18 other repositories, not deployed from carma</summary>

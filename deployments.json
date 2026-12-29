@@ -18,168 +18,14 @@
    }
   },
   {
-   "repo": "corona-praeventation",
-   "project": "corona-praeventation",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/corona-praeventation/",
-   "deployed": {
-    "at": "2026-12-28T12:03:57Z",
-    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
-    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "docviewer-playground",
-   "project": "docviewer-playground",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/docviewer-playground/",
-   "deployed": {
-    "at": "2026-12-26T17:45:16Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "feature-info-playground",
-   "project": "feature-info-playground",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/feature-info-playground/",
-   "deployed": {
-    "at": "2026-12-28T12:02:22Z",
-    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
-    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "fuzzy-search-playground",
-   "project": "fuzzy-search-playground",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/fuzzy-search-playground/",
-   "deployed": {
-    "at": "2026-12-26T17:45:22Z",
-    "commit": "08e14748f75eaf45b1f6ab7cda450933791b96da",
-    "title": "Merge pull request #871 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "generic-topicmap",
-   "project": "generic-topicmaps-playground",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/generic-topicmap/",
-   "deployed": {
-    "at": "2026-12-28T12:02:05Z",
-    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
-    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "geoportal-playground",
-   "project": "geoportal-playground",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/geoportal-playground/",
-   "deployed": {
-    "at": "2026-12-28T12:04:16Z",
-    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
-    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "map-control-playground",
-   "project": "map-control-playground",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/map-control-playground/",
-   "deployed": {
-    "at": "2026-12-28T12:04:21Z",
-    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
-    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
    "repo": "measurements-playground",
    "project": "measurements-playground",
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-28T12:04:47Z",
-    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
-    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "ng-topicmap-playground",
-   "project": "ng-topicmap-playground",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/",
-   "deployed": {
-    "at": "2026-12-28T12:03:56Z",
-    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
-    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "parkscheinautomaten",
-   "project": "parkscheinautomaten",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/parkscheinautomaten/",
-   "deployed": {
-    "at": "2026-12-28T12:05:30Z",
-    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
-    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "techdemo",
-   "project": "techdemo",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/techdemo/",
-   "deployed": {
-    "at": "2026-12-28T07:05:58Z",
-    "commit": "265f4fd8067879d56d025ef96a1546fa8252ad03",
-    "title": "Merge pull request #905 from cismet/feature/0868-cesium-to-maplibre-silent-upgrade--carma-api-pilot--addon-host"
-   },
-   "live": {
-    "kind": "same"
-   }
-  },
-  {
-   "repo": "vector",
-   "project": "vector",
-   "target": "dev",
-   "url": "https://carma-dev-playground-deployments.github.io/vector/",
-   "deployed": {
-    "at": "2026-12-28T12:03:28Z",
-    "commit": "e68cd16146b9e118e361338c6bb403751bba1775",
-    "title": "Merge pull request #787 from cismet/feature/0785-add-routing-addon"
+    "at": "2026-12-29T12:24:53Z",
+    "commit": "973cce20884d369e580673c3dad8691eab4a3d18",
+    "title": "Merge pull request #908 from cismet/feature/carma-twin-city-folders"
    },
    "live": {
     "kind": "same"
@@ -205,8 +51,44 @@
    "url": "https://carma-dev-playground-deployments.github.io/cesium-reference/"
   },
   {
+   "repo": "corona-praeventation",
+   "url": "https://carma-dev-playground-deployments.github.io/corona-praeventation/"
+  },
+  {
    "repo": "deployment_template",
    "url": "https://carma-dev-playground-deployments.github.io/deployment_template/"
+  },
+  {
+   "repo": "docviewer-playground",
+   "url": "https://carma-dev-playground-deployments.github.io/docviewer-playground/"
+  },
+  {
+   "repo": "feature-info-playground",
+   "url": "https://carma-dev-playground-deployments.github.io/feature-info-playground/"
+  },
+  {
+   "repo": "fuzzy-search-playground",
+   "url": "https://carma-dev-playground-deployments.github.io/fuzzy-search-playground/"
+  },
+  {
+   "repo": "generic-topicmap",
+   "url": "https://carma-dev-playground-deployments.github.io/generic-topicmap/"
+  },
+  {
+   "repo": "geoportal-playground",
+   "url": "https://carma-dev-playground-deployments.github.io/geoportal-playground/"
+  },
+  {
+   "repo": "map-control-playground",
+   "url": "https://carma-dev-playground-deployments.github.io/map-control-playground/"
+  },
+  {
+   "repo": "ng-topicmap-playground",
+   "url": "https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/"
+  },
+  {
+   "repo": "parkscheinautomaten",
+   "url": "https://carma-dev-playground-deployments.github.io/parkscheinautomaten/"
   },
   {
    "repo": "pointclouds",
@@ -215,6 +97,14 @@
   {
    "repo": "stories",
    "url": "https://carma-dev-playground-deployments.github.io/stories/"
+  },
+  {
+   "repo": "techdemo",
+   "url": "https://carma-dev-playground-deployments.github.io/techdemo/"
+  },
+  {
+   "repo": "vector",
+   "url": "https://carma-dev-playground-deployments.github.io/vector/"
   }
  ]
 }

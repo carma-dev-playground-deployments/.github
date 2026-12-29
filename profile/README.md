@@ -12,28 +12,28 @@ The playgrounds of [cismet/carma](https://github.com/cismet/carma) as built from
 | Playground | Deployed | carma commit |
 |---|---|---|
 | [alkis-renderer-playground](https://carma-dev-playground-deployments.github.io/alkis-renderer-playground/) | 2026-12-26 18:41 | [`08e1474`](https://github.com/cismet/carma/commit/08e14748f75eaf45b1f6ab7cda450933791b96da) Merge pull request #871 from cismet/feature/0868-cesium-to-mapl… |
-| [corona-praeventation](https://carma-dev-playground-deployments.github.io/corona-praeventation/) | 2026-12-28 13:03 | [`e68cd16`](https://github.com/cismet/carma/commit/e68cd16146b9e118e361338c6bb403751bba1775) Merge pull request #787 from cismet/feature/0785-add-routing-ad… |
-| [docviewer-playground](https://carma-dev-playground-deployments.github.io/docviewer-playground/) | 2026-12-26 18:45 | [`08e1474`](https://github.com/cismet/carma/commit/08e14748f75eaf45b1f6ab7cda450933791b96da) Merge pull request #871 from cismet/feature/0868-cesium-to-mapl… |
-| [feature-info-playground](https://carma-dev-playground-deployments.github.io/feature-info-playground/) | 2026-12-28 13:02 | [`e68cd16`](https://github.com/cismet/carma/commit/e68cd16146b9e118e361338c6bb403751bba1775) Merge pull request #787 from cismet/feature/0785-add-routing-ad… |
-| [fuzzy-search-playground](https://carma-dev-playground-deployments.github.io/fuzzy-search-playground/) | 2026-12-26 18:45 | [`08e1474`](https://github.com/cismet/carma/commit/08e14748f75eaf45b1f6ab7cda450933791b96da) Merge pull request #871 from cismet/feature/0868-cesium-to-mapl… |
-| [generic-topicmaps-playground](https://carma-dev-playground-deployments.github.io/generic-topicmap/) | 2026-12-28 13:02 | [`e68cd16`](https://github.com/cismet/carma/commit/e68cd16146b9e118e361338c6bb403751bba1775) Merge pull request #787 from cismet/feature/0785-add-routing-ad… |
-| [geoportal-playground](https://carma-dev-playground-deployments.github.io/geoportal-playground/) | 2026-12-28 13:04 | [`e68cd16`](https://github.com/cismet/carma/commit/e68cd16146b9e118e361338c6bb403751bba1775) Merge pull request #787 from cismet/feature/0785-add-routing-ad… |
-| [map-control-playground](https://carma-dev-playground-deployments.github.io/map-control-playground/) | 2026-12-28 13:04 | [`e68cd16`](https://github.com/cismet/carma/commit/e68cd16146b9e118e361338c6bb403751bba1775) Merge pull request #787 from cismet/feature/0785-add-routing-ad… |
-| [measurements-playground](https://carma-dev-playground-deployments.github.io/measurements-playground/) | 2026-12-28 13:04 | [`e68cd16`](https://github.com/cismet/carma/commit/e68cd16146b9e118e361338c6bb403751bba1775) Merge pull request #787 from cismet/feature/0785-add-routing-ad… |
-| [ng-topicmap-playground](https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/) | 2026-12-28 13:03 | [`e68cd16`](https://github.com/cismet/carma/commit/e68cd16146b9e118e361338c6bb403751bba1775) Merge pull request #787 from cismet/feature/0785-add-routing-ad… |
-| [parkscheinautomaten](https://carma-dev-playground-deployments.github.io/parkscheinautomaten/) | 2026-12-28 13:05 | [`e68cd16`](https://github.com/cismet/carma/commit/e68cd16146b9e118e361338c6bb403751bba1775) Merge pull request #787 from cismet/feature/0785-add-routing-ad… |
-| [techdemo](https://carma-dev-playground-deployments.github.io/techdemo/) | 2026-12-28 08:05 | [`265f4fd`](https://github.com/cismet/carma/commit/265f4fd8067879d56d025ef96a1546fa8252ad03) Merge pull request #905 from cismet/feature/0868-cesium-to-mapl… |
-| [vector](https://carma-dev-playground-deployments.github.io/vector/) | 2026-12-28 13:03 | [`e68cd16`](https://github.com/cismet/carma/commit/e68cd16146b9e118e361338c6bb403751bba1775) Merge pull request #787 from cismet/feature/0785-add-routing-ad… |
+| [measurements-playground](https://carma-dev-playground-deployments.github.io/measurements-playground/) | 2026-12-29 13:24 | [`973cce2`](https://github.com/cismet/carma/commit/973cce20884d369e580673c3dad8691eab4a3d18) Merge pull request #908 from cismet/feature/carma-twin-city-fol… |
 
 <details>
-<summary>7 other repositories, not deployed from carma</summary>
+<summary>18 other repositories, not deployed from carma</summary>
 
 - [annotations](https://github.com/carma-dev-playground-deployments/annotations) ([page](https://carma-dev-playground-deployments.github.io/annotations/))
 - [carmamap-playground](https://github.com/carma-dev-playground-deployments/carmamap-playground) ([page](https://carma-dev-playground-deployments.github.io/carmamap-playground/))
 - [cesium-playground](https://github.com/carma-dev-playground-deployments/cesium-playground) ([page](https://carma-dev-playground-deployments.github.io/cesium-playground/))
 - [cesium-reference](https://github.com/carma-dev-playground-deployments/cesium-reference) ([page](https://carma-dev-playground-deployments.github.io/cesium-reference/))
+- [corona-praeventation](https://github.com/carma-dev-playground-deployments/corona-praeventation) ([page](https://carma-dev-playground-deployments.github.io/corona-praeventation/))
 - [deployment_template](https://github.com/carma-dev-playground-deployments/deployment_template) ([page](https://carma-dev-playground-deployments.github.io/deployment_template/))
+- [docviewer-playground](https://github.com/carma-dev-playground-deployments/docviewer-playground) ([page](https://carma-dev-playground-deployments.github.io/docviewer-playground/))
+- [feature-info-playground](https://github.com/carma-dev-playground-deployments/feature-info-playground) ([page](https://carma-dev-playground-deployments.github.io/feature-info-playground/))
+- [fuzzy-search-playground](https://github.com/carma-dev-playground-deployments/fuzzy-search-playground) ([page](https://carma-dev-playground-deployments.github.io/fuzzy-search-playground/))
+- [generic-topicmap](https://github.com/carma-dev-playground-deployments/generic-topicmap) ([page](https://carma-dev-playground-deployments.github.io/generic-topicmap/))
+- [geoportal-playground](https://github.com/carma-dev-playground-deployments/geoportal-playground) ([page](https://carma-dev-playground-deployments.github.io/geoportal-playground/))
+- [map-control-playground](https://github.com/carma-dev-playground-deployments/map-control-playground) ([page](https://carma-dev-playground-deployments.github.io/map-control-playground/))
+- [ng-topicmap-playground](https://github.com/carma-dev-playground-deployments/ng-topicmap-playground) ([page](https://carma-dev-playground-deployments.github.io/ng-topicmap-playground/))
+- [parkscheinautomaten](https://github.com/carma-dev-playground-deployments/parkscheinautomaten) ([page](https://carma-dev-playground-deployments.github.io/parkscheinautomaten/))
 - [pointclouds](https://github.com/carma-dev-playground-deployments/pointclouds) ([page](https://carma-dev-playground-deployments.github.io/pointclouds/))
 - [stories](https://github.com/carma-dev-playground-deployments/stories) ([page](https://carma-dev-playground-deployments.github.io/stories/))
+- [techdemo](https://github.com/carma-dev-playground-deployments/techdemo) ([page](https://carma-dev-playground-deployments.github.io/techdemo/))
+- [vector](https://github.com/carma-dev-playground-deployments/vector) ([page](https://carma-dev-playground-deployments.github.io/vector/))
 
 </details>

@@ -23,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-29T14:50:50Z",
-    "commit": "1ed214fe55a5b11846b6a25a786f862732bac0c9",
-    "title": "feat(stadtplan): put the aerial photo on the vector Stadtplan"
+    "at": "2026-12-30T10:37:08Z",
+    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
+    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
    },
    "live": {
     "kind": "same"

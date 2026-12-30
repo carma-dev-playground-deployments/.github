@@ -23,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-30T11:00:56Z",
-    "commit": "99080efad7427455592097c99c44ce1fc299385e",
-    "title": "update motis client to 2.11.4"
+    "at": "2026-12-30T13:47:43Z",
+    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
+    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
    },
    "live": {
     "kind": "same"

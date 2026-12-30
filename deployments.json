@@ -23,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-30T13:47:43Z",
-    "commit": "970fd157017caeace7f388c30c1141c2f07ba778",
-    "title": "Merge pull request #912 from cismet/feature/4346-raster-layers-on-lod2-and-mesh"
+    "at": "2026-12-30T14:45:38Z",
+    "commit": "b54865fe4ee6e6eb5a32f69cc225172d9613e5e1",
+    "title": "fix(maplibre): do not request a running single-image WMS again"
    },
    "live": {
     "kind": "same"

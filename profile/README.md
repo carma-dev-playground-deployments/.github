@@ -12,7 +12,7 @@ The playgrounds of [cismet/carma](https://github.com/cismet/carma) as built from
 | Playground | Deployed | carma commit |
 |---|---|---|
 | [alkis-renderer-playground](https://carma-dev-playground-deployments.github.io/alkis-renderer-playground/) | 2026-12-26 18:41 | [`08e1474`](https://github.com/cismet/carma/commit/08e14748f75eaf45b1f6ab7cda450933791b96da) Merge pull request #871 from cismet/feature/0868-cesium-to-mapl… |
-| [measurements-playground](https://carma-dev-playground-deployments.github.io/measurements-playground/) | 2026-12-30 11:37 | [`ecdfdd6`](https://github.com/cismet/carma/commit/ecdfdd648840701e500993d085bb534002f8d5c7) Merge pull request #911 from cismet/feature/0907-georeferencing… |
+| [measurements-playground](https://carma-dev-playground-deployments.github.io/measurements-playground/) | 2026-12-30 12:00 | [`99080ef`](https://github.com/cismet/carma/commit/99080efad7427455592097c99c44ce1fc299385e) update motis client to 2.11.4 |
 
 <details>
 <summary>18 other repositories, not deployed from carma</summary>

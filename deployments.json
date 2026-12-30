@@ -23,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-30T10:37:08Z",
-    "commit": "ecdfdd648840701e500993d085bb534002f8d5c7",
-    "title": "Merge pull request #911 from cismet/feature/0907-georeferencing-of-site-plans"
+    "at": "2026-12-30T11:00:56Z",
+    "commit": "99080efad7427455592097c99c44ce1fc299385e",
+    "title": "update motis client to 2.11.4"
    },
    "live": {
     "kind": "same"

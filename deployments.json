@@ -23,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-30T14:45:38Z",
-    "commit": "b54865fe4ee6e6eb5a32f69cc225172d9613e5e1",
-    "title": "fix(maplibre): do not request a running single-image WMS again"
+    "at": "2026-12-30T15:34:56Z",
+    "commit": "b8d3a1cd730058ba4c6d41cef48c64a84d6ec823",
+    "title": "fix(maplibre): switch the 3D view without waiting for a single-image WMS"
    },
    "live": {
     "kind": "same"

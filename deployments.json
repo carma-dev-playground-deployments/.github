@@ -23,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-30T15:34:56Z",
-    "commit": "b8d3a1cd730058ba4c6d41cef48c64a84d6ec823",
-    "title": "fix(maplibre): switch the 3D view without waiting for a single-image WMS"
+    "at": "2026-12-30T17:50:45Z",
+    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
+    "title": "add wheelchair mode to routing"
    },
    "live": {
     "kind": "same"

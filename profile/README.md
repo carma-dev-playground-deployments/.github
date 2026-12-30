@@ -12,7 +12,7 @@ The playgrounds of [cismet/carma](https://github.com/cismet/carma) as built from
 | Playground | Deployed | carma commit |
 |---|---|---|
 | [alkis-renderer-playground](https://carma-dev-playground-deployments.github.io/alkis-renderer-playground/) | 2026-12-26 18:41 | [`08e1474`](https://github.com/cismet/carma/commit/08e14748f75eaf45b1f6ab7cda450933791b96da) Merge pull request #871 from cismet/feature/0868-cesium-to-mapl… |
-| [measurements-playground](https://carma-dev-playground-deployments.github.io/measurements-playground/) | 2026-12-30 16:34 | [`b8d3a1c`](https://github.com/cismet/carma/commit/b8d3a1cd730058ba4c6d41cef48c64a84d6ec823) fix(maplibre): switch the 3D view without waiting for a single-… |
+| [measurements-playground](https://carma-dev-playground-deployments.github.io/measurements-playground/) | 2026-12-30 18:50 | [`8041f5a`](https://github.com/cismet/carma/commit/8041f5aae011dbdc87b65ee9600db738541d325a) add wheelchair mode to routing |
 
 <details>
 <summary>18 other repositories, not deployed from carma</summary>

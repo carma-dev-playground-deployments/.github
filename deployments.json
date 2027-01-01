@@ -23,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2026-12-30T17:50:45Z",
-    "commit": "8041f5aae011dbdc87b65ee9600db738541d325a",
-    "title": "add wheelchair mode to routing"
+    "at": "2027-01-01T13:44:36Z",
+    "commit": "06bdc003830cf67189a403e4442817e8ccc73b6d",
+    "title": "chore(mapping-utils): remove the unused layer for our own 2024 orthophoto"
    },
    "live": {
     "kind": "same"

@@ -12,7 +12,7 @@ The playgrounds of [cismet/carma](https://github.com/cismet/carma) as built from
 | Playground | Deployed | carma commit |
 |---|---|---|
 | [alkis-renderer-playground](https://carma-dev-playground-deployments.github.io/alkis-renderer-playground/) | 2026-12-26 18:41 | [`08e1474`](https://github.com/cismet/carma/commit/08e14748f75eaf45b1f6ab7cda450933791b96da) Merge pull request #871 from cismet/feature/0868-cesium-to-mapl… |
-| [measurements-playground](https://carma-dev-playground-deployments.github.io/measurements-playground/) | 2026-12-30 18:50 | [`8041f5a`](https://github.com/cismet/carma/commit/8041f5aae011dbdc87b65ee9600db738541d325a) add wheelchair mode to routing |
+| [measurements-playground](https://carma-dev-playground-deployments.github.io/measurements-playground/) | 2027-01-01 14:44 | [`06bdc00`](https://github.com/cismet/carma/commit/06bdc003830cf67189a403e4442817e8ccc73b6d) chore(mapping-utils): remove the unused layer for our own 2024… |
 
 <details>
 <summary>18 other repositories, not deployed from carma</summary>

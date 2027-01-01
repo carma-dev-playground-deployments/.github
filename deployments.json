@@ -23,9 +23,9 @@
    "target": "dev",
    "url": "https://carma-dev-playground-deployments.github.io/measurements-playground/",
    "deployed": {
-    "at": "2027-01-01T13:44:36Z",
-    "commit": "06bdc003830cf67189a403e4442817e8ccc73b6d",
-    "title": "chore(mapping-utils): remove the unused layer for our own 2024 orthophoto"
+    "at": "2027-01-01T14:08:20Z",
+    "commit": "3942c58df9f269bc5baecebc7f619fd9a583fdcb",
+    "title": "feat(mesh): load the 2024 city mesh with compressed textures"
    },
    "live": {
     "kind": "same"
